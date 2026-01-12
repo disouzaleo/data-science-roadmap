@@ -1,3 +1,23 @@
+Hello,
+
+I came across your profile while reviewing strong blockchain builders on GitHub, and your background immediately stood out to me. You’ve clearly worked at the level where architecture, security, and long-term product thinking really matter.
+
+At Sponstar, we’re building a decentralized gaming platform that blends Web3 mechanics with AI-driven systems. We’re now at a pivotal stage: the MVP is complete, the full Figma product design is ready, and the project is fully funded with a $5M investment to take it through launch and scale.
+
+We’re currently looking for a CTO — someone who can own the technical vision, lead architecture decisions, and help shape the platform from a strong foundation into a category-defining product. Based on your experience in blockchain systems and advanced engineering, I believe you could play a key leadership role rather than just “join a team.”
+
+If you are interested in this, let me know.
+
+You can reach me on Telegram: @CryptoTechHiring or book a meeting using this and let me know:
+
+https://calendly.com/interview-steve/30min
+
+Looking forward to connecting,
+Steve Johnson
+
+
+
+
 # Guia do Cientista de Dados das Galáxias
 
 **DISCLAIMER**: *Este repositório foi feito pela e para a comunidade. Existem opiniões divergentes sobre o que básico e o que é avançado entre outros temas. Caso discorde de alguma coisa que está escrita aqui, fique a vontade para fazer um pull request melhorando as descrições feitas aqui. Se possuir material interessante, por favor compartilhe com a comunidade. Estamos aqui para crescermos juntos.*
